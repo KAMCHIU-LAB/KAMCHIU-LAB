@@ -1,10 +1,10 @@
-# KAMCHIU｜广告算法工程师
+# KAMCHIU｜广告出价算法工程师
 
- 3 年工作经验 · 香港科技大学硕士（EE）· 中山大学本科
+3 年工作经验 · 香港科技大学电子工程硕士 · 中山大学本科
 
-工作方向包括 **生成式出价、oCPD 双目标优化与 Agent 工具集成**。公开研究聚焦一个问题：预测转化率发生偏移时，如何在预算 / CPA 约束下保留转化，并判断复杂模型是否值得引入。
+我做**广告出价与转化响应建模**，关注 pCVR 发生偏移、转化反馈尚未回传时，怎样在预算与 CPA 约束下做出价决策。我的公开研究用可复现的模拟实验比较条件生成模型、简单反馈与控制策略，衡量它们对转化、投放成本和约束违约的实际影响。
 
-Advertising algorithms engineer working on generative response modeling, constrained bidding and reproducible evaluation.
+Advertising algorithms engineer focused on conversion response modeling, budget- and CPA-constrained bidding, and reproducible evaluation.
 
 ## 从这里开始
 
@@ -34,15 +34,17 @@ Advertising algorithms engineer working on generative response modeling, constra
 
 [延迟反馈结果与边界](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-delayed-findings.md) · [控制策略对照](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-delayed-strategy-findings.md)
 
-## 其他工程实践
+## 独立研究与工程实践
 
-[Stock Monitor](https://github.com/KAMCHIU-LAB/Stock_Monitor)：多市场数据接入、数据质量检查、规则分析与结构化终端报告。作为数据处理和工程实现的补充作品，评分的适用范围见[数据质量说明](https://github.com/KAMCHIU-LAB/Stock_Monitor/blob/main/AUDIT.md)。
+[美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/us-market-index-research)比较长期指数策略、美国与全球宽基、股息与动量风格，以及高估值下的十年实际回报。研究附 Python 脚本、可复算结果和数据出处。
+
+Stock Monitor 涵盖多市场数据接入、数据质量检查、规则分析与结构化终端报告。项目记录了各项评分能支持的判断和适用样本。[Stock Monitor](https://github.com/KAMCHIU-LAB/Stock_Monitor) · [数据质量说明](https://github.com/KAMCHIU-LAB/Stock_Monitor/blob/main/AUDIT.md)
 
 [工作流、Skill 与提示词资源库](toolkit/README.md) 收录学习文档、实验设计和 Agent 交接等可复用模板与样例。
 
 ## 技术与交流
 
-Python · PyTorch · SQL · Transformer · Flow Matching · RTB / oCPX · 仿真与实验设计
+Python · PyTorch · SQL · Flow Matching · RTB / oCPX · 预算与 CPA 约束优化 · 仿真与实验设计
 
 欢迎通过 [项目 Issue](https://github.com/KAMCHIU-LAB/trajectory-lab/issues) 交流出价建模、实验设计和复现问题。
 
