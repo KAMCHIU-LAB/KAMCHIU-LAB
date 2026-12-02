@@ -1,10 +1,12 @@
 # KAMCHIU
 
-我是广告出价算法工程师，有 3 年工作经验，主要做转化响应建模和预算、CPA 约束下的出价决策。我也探索一人公司，研究股票投资策略，跟踪广告与 AI 行业动向，并开发自己日常用得上的工具。
+**广告出价算法工程师** · 3 年工作经验
 
-香港科技大学电子工程硕士 · 中山大学本科
+- **专业方向** · 转化响应建模、预算与 CPA 约束下的出价优化
+- **研究与实践** · 一人公司探索、股票投资策略优化、广告与 AI 行业洞察、日常工具开发
+- **教育背景** · 香港科技大学电子工程硕士、中山大学本科
 
-I work on ad bidding and explore solo businesses, equity strategies, industry trends, and tools for everyday work.
+*Advertising Bidding Engineer · Conversion Modeling · Budget- and CPA-Constrained Bidding*
 
 ## 按主题浏览
 
