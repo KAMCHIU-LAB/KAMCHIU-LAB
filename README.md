@@ -2,7 +2,7 @@
 
 3 年工作经验 · 香港科技大学电子工程硕士 · 中山大学本科
 
-我做**广告出价与转化响应建模**，关注 pCVR 发生偏移、转化反馈尚未回传时，怎样在预算与 CPA 约束下做出价决策。我的公开研究用可复现的模拟实验比较条件生成模型、简单反馈与控制策略，衡量它们对转化、投放成本和约束违约的实际影响。
+**广告出价与转化响应建模**，关注 pCVR 发生偏移、转化反馈尚未回传时，怎样在预算与 CPA 约束下做出价决策。公开研究用可复现的模拟实验比较条件生成模型、简单反馈与控制策略，衡量它们对转化、投放成本和约束违约的实际影响。
 
 Advertising algorithms engineer focused on conversion response modeling, budget- and CPA-constrained bidding, and reproducible evaluation.
 
