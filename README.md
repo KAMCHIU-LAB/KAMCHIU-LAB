@@ -4,7 +4,7 @@
 
 - **专业方向** · 转化响应建模、预算与 CPA 约束下的出价优化
 - **研究与实践** · 一人公司探索、股票投资策略优化、广告与 AI 行业洞察、日常工具开发
-- 香港科技大学硕士（电子工程）｜中山大学本科
+- 香港科技大学硕士 ｜ 中山大学本科 ｜ 电子工程
 
 *Advertising Bidding Engineer · Conversion Modeling · Budget- and CPA-Constrained Bidding*
 
