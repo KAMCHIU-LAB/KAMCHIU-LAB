@@ -38,6 +38,8 @@ Advertising algorithms engineer working on generative response modeling, constra
 
 [Stock Monitor](https://github.com/KAMCHIU-LAB/Stock_Monitor)：多市场数据接入、数据质量检查、规则分析与结构化终端报告。作为数据处理和工程实现的补充作品，评分的适用范围见[数据质量说明](https://github.com/KAMCHIU-LAB/Stock_Monitor/blob/main/AUDIT.md)。
 
+[工作流、Skill 与提示词资源库](toolkit/README.md) 收录学习文档、实验设计和 Agent 交接等可复用模板与样例。
+
 ## 技术与交流
 
 Python · PyTorch · SQL · Transformer · Flow Matching · RTB / oCPX · 仿真与实验设计
