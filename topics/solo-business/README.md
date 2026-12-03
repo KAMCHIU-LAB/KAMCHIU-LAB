@@ -2,13 +2,11 @@
 
 [返回主页](../../README.md)
 
-记录个人项目如何从选题开始，经过成本与收益评估，走到可检查的交付。这里从已经公开的内容生产工作流和项目模板开始。
+记录个人项目如何从选题开始，经过成本与收益评估，走到可检查的交付。这里从内容制作方法和项目模板开始。
 
 ## 内容生产与交付
 
-- [三平台图文编辑工作流](https://github.com/KAMCHIU-LAB/wechat-editorial-workflow)覆盖选题、查证、独立审校和交付，支持同步公众号草稿和生成小红书、抖音图文包。
-- [看一份完整样例](https://github.com/KAMCHIU-LAB/wechat-editorial-workflow/blob/main/examples/demo/README.md)，从同一选题查看文章和各平台交付物。
-- [复验与测算](https://github.com/KAMCHIU-LAB/wechat-editorial-workflow/blob/main/docs/复验与测算.md)记录怎么复查流程、怎么算单篇成本。
+从同一份证据材料出发，审校后同步公众号草稿，并生成小红书、抖音的图文素材。各平台保留自己的版本和交付记录。[内容制作与验收](../../toolkit/workflows/editorial-production.md)
 
 ## 项目判断与复盘
 
