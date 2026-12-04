@@ -5,6 +5,8 @@ description: Maintain a user-supplied contact workbook by adding or updating sel
 
 # 联系人工作簿维护
 
+[English](SKILL.en.md) · **简体中文**
+
 用户要求新增、指定更新或按已有标记批量更新联系人时使用。先读[工作簿字段与执行样例](references/workbook-schema.md)，再检查用户提供的实际工作簿。
 
 1. **定位范围。** 确认文件、工作表、匹配键、标记含义以及可写字段。按标记批量更新时只处理符合标记的行。指定更新时只处理明确指定的行。指令与现有标记冲突时，请用户确认目标行。

@@ -1,5 +1,7 @@
 # 成本收益与价值呈现模板
 
+[English](project-value.en.md) · **简体中文**
+
 ## 成本收益表
 
 ~~~text

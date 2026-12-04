@@ -1,12 +1,12 @@
 # 出价算法工程
 
-[返回主页](../../README.md)
+[English](README.en.md) · **简体中文** · [返回主页](../../README.zh-CN.md)
 
 研究转化响应估计出现偏差、转化反馈尚未回传时，怎样在预算和 CPA 约束下选择出价动作。
 
 ## 代表项目 · TrajectoryLab
 
-[中文总览](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [主要结果与适用边界](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-findings.md) · [CPU 复现](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md)
+[中文总览](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [主要结果与适用边界](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-findings.md) · [CPU 回放说明](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md)
 
 基于公开 AuctionNet 做独立模拟实验。在 pCVR 高估 50% 的场景，3 个冻结响应模型在 24 个新模拟市场相对冻结反馈基线，转化提升 8.4%，CPA 违约频率下降 24.8 个百分点，CPA 惩罚评分提升 17.6%。结果适用于这次固定对手模拟的高估场景。
 

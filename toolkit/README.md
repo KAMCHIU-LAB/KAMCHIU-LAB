@@ -1,6 +1,8 @@
 # 工作流 Skill 与提示词资源库
 
-[返回个人主页](../README.md) · [日常工具开发](../topics/tools/README.md)
+[English](README.en.md) · **简体中文**
+
+[返回个人主页](../README.zh-CN.md) · [日常工具开发](../topics/tools/README.md)
 
 每个任务都有可直接使用的资源。先照一份填好的样例做一遍，再换成自己的主题、数据或目标。
 
@@ -12,7 +14,7 @@
 | 算一个项目值不值得做 | [成本收益计算](workflows/cost-benefit.md) | [成本收益表](templates/project-value.md#成本收益表) · [逐步演算](examples/project-value-example.md#成本收益演算) |
 | 把项目价值讲给评审或面试官 | [价值呈现](workflows/value-presentation.md) | [价值呈现稿](templates/project-value.md#价值呈现稿) · [汇报、README 与面试样例](examples/project-value-example.md#三种呈现方式) |
 | 写文章并核查出处 | [写稿和审校提示词](prompts/editorial-draft-and-review.md) → [内容编辑和交付](workflows/editorial-production.md) | [选题与交付模板](workflows/editorial-production.md#选题与交付模板) · [审校和定稿样例](workflows/editorial-production.md#虚构样例) |
-| 写简历或维护联系人表 | [简历 Skill](skills/resume-writer/SKILL.md) · [联系人 Skill](skills/network-profile-maintenance/SKILL.md) | [两份调用样例](examples/skill-invocations.md) · [联系人字段约定](skills/network-profile-maintenance/references/workbook-schema.md) |
+| 写简历或维护联系人表 | [简历 Skill](skills/resume-writer/SKILL.zh-CN.md) · [联系人 Skill](skills/network-profile-maintenance/SKILL.md) | [两份调用样例](examples/skill-invocations.md) · [联系人字段约定](skills/network-profile-maintenance/references/workbook-schema.md) |
 | 修一张人像或处理一批照片 | [人像修图提示词](prompts/portrait-retouch.md) · [批量修图流程](workflows/portrait-processing.md) | [批次模板](workflows/portrait-processing.md#批次模板) · [样片和抽检示例](workflows/portrait-processing.md#虚构样例) |
 
 ## 使用方式

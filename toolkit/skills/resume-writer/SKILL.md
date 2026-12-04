@@ -5,6 +5,8 @@ description: Create, revise, or polish a resume/CV for a target role, from evide
 
 # Resume Writer
 
+**English** · [简体中文](SKILL.zh-CN.md)
+
 Use this skill when the user asks to create, update, tailor, or visually polish a resume/CV. Work on the materials and formats they identify. For cover-letter-only requests or general career advice, answer directly without activating this workflow.
 
 ## Workflow

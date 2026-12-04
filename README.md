@@ -1,27 +1,33 @@
 # KAMCHIU
 
-**广告出价算法工程师** · 3 年工作经验
+**English** · [简体中文](README.zh-CN.md)
 
-- **专业方向** · 转化响应建模、预算与 CPA 约束下的出价优化
-- **研究与实践** · 一人公司探索、股票投资策略优化、广告与 AI 行业洞察、日常工具开发
-- 香港科技大学硕士 ｜ 中山大学本科 ｜ 电子工程
+**Machine Learning Engineer, Ads Bidding** · 3 years of experience
 
-*Advertising Bidding Engineer · Conversion Modeling · Budget- and CPA-Constrained Bidding*
+Conversion response modeling and bid optimization under budget and cost-per-acquisition (CPA) constraints. Work spans auction replay, online experiments, and model deployment.
 
-## 按主题浏览
+Master’s in Electronic Engineering, Hong Kong University of Science and Technology · Bachelor’s in Electronic Information Science and Technology, Sun Yat-sen University
 
-| 方向 | 这一块有什么 | 直接入口 |
+## Featured research
+
+**[TrajectoryLab](https://github.com/KAMCHIU-LAB/trajectory-lab)** studies what happens to bidding decisions when conversion estimates drift or feedback arrives late. In a fixed-opponent simulation with conversion probabilities overestimated by 50%, three frozen response models were evaluated across 24 new markets against a frozen feedback baseline. Conversions rose 8.4% and the frequency of CPA violations fell 24.8 percentage points. [Results and limitations](https://github.com/KAMCHIU-LAB/trajectory-lab#evidence-so-far) · [CPU replay guide](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md)
+
+<a id="按主题浏览"></a>
+
+## Explore by topic
+
+| Area | Work | Start here |
 | --- | --- | --- |
-| [一人公司探索](topics/solo-business/README.md) | 搭建可按产品配置的信息工作台，将同一批公开资料做成项目资料表、机会简报和图文稿。 | [信息产品工作台](topics/solo-business/README.md#信息产品工作台) · [成本收益计算](toolkit/workflows/cost-benefit.md) |
-| [股票投资策略优化](topics/investment/README.md) | 研究长期指数配置、风格因子与风险告警，用同一口径的历史数据复核策略。 | [美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/us-market-index-research) |
-| [出价算法工程](topics/ad-bidding/README.md) | 在可复现的模拟实验中研究转化预估偏差、延迟反馈与预算、CPA 约束。 | [TrajectoryLab 中文总览](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [主要结果](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-findings.md) · [CPU 复现](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md) |
-| [行业洞察](topics/industry-insights/README.md) | 跟踪广告出价研究、AI 编程工具与模型进展，保留原始出处和证据边界。 | [研究简报](topics/industry-insights/README.md#广告技术与研究) · [每周阅读队列](topics/industry-insights/README.md#ai-工具与模型进展) |
-| [日常工具开发](topics/tools/README.md) | 收录知识管理、开发环境和日常流程里的小工具，以及能直接套用的提示词和模板。 | [工作流与提示词工具箱](toolkit/README.md) · [学习文档提示词](toolkit/prompts/learning-document.md) |
+| [Ads bidding](topics/ad-bidding/README.en.md) | Response estimation, delayed feedback, and constrained bidding in reproducible auction simulations. | [Experiment design](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-protocol.md) |
+| [Independent products](topics/solo-business/README.en.md) | A configurable research and editorial workspace that turns public sources into project records, opportunity briefs, and articles. | [How the workspace is used](topics/solo-business/README.en.md#research-and-editorial-workspace) |
+| [Investment research](topics/investment/README.en.md) | Long-term index allocation, factor attribution, and market-risk signals tested on comparable historical data. | [U.S. and global equity index research](https://github.com/KAMCHIU-LAB/us-market-index-research) |
+| [Industry research](topics/industry-insights/README.en.md) | Notes on ads research and AI engineering, with original sources and open questions. | [Weekly AI reading queue](topics/industry-insights/README.en.md#weekly-ai-reading-queue) |
+| [Developer tools](topics/tools/README.en.md) | Knowledge management, local development, and reusable prompts and workflows. | [Workflow and prompt library](toolkit/README.en.md) |
 
-## 技术与交流
+<a id="技术与交流"></a>
 
-Python · PyTorch · SQL · RTB / oCPX · 出价与约束优化 · 仿真与实验设计
+## Technical background and contact
 
-欢迎在对应仓库的 Issue 交流。出价建模、实验设计和复现问题可以发到 [TrajectoryLab Issues](https://github.com/KAMCHIU-LAB/trajectory-lab/issues)。
+Python · PyTorch · SQL · RTB / oCPX · constrained optimization · simulation and experimental design
 
-公开研究使用公开来源与独立实现，方法来源和实验边界见各项目文档。
+The public research uses public sources and independent implementations. Each project documents its methods and evaluation scope. Questions about bidding models, evaluation, or reproduction are welcome in [TrajectoryLab Issues](https://github.com/KAMCHIU-LAB/trajectory-lab/issues).

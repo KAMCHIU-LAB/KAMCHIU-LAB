@@ -1,5 +1,7 @@
 # 人像修图提示词
 
+[English](portrait-retouch.en.md) · **简体中文**
+
 先填要修的位置、希望的效果和要保留的特征。批量处理前用代表性原片试修。选择照片、复核与导出的步骤见[人像批量修图](../workflows/portrait-processing.md)。
 
 ## 可复制指令

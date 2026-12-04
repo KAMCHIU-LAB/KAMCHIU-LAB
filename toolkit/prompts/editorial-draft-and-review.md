@@ -1,5 +1,7 @@
 # 有证据的写稿与审校提示词
 
+[English](editorial-draft-and-review.en.md) · **简体中文**
+
 准备目标读者、选题和可读的来源片段。先用写稿提示词出草稿，再把相同材料和草稿交给审校者。完整交付见[内容编辑工作流](../workflows/editorial-production.md)。
 
 ## 写稿

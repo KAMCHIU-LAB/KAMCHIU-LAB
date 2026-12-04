@@ -1,5 +1,7 @@
 # 项目价值呈现
 
+[English](value-presentation.en.md) · **简体中文**
+
 同一个项目可以用于立项决策、技术评审、README 或面试。先确定对方要作的判断，再选能支撑它的指标和证据。用[价值呈现稿](../templates/project-value.md#价值呈现稿)起草。
 
 1. **说明谁遇到了什么问题。** 用一个任务或指标描述基线。例如「编辑审校一篇稿件平均要 18 分钟，证据分散在多个页面」。
@@ -16,4 +18,4 @@
 
 如果暂无量化结果，可呈现有证据的能力变化，例如能回溯每条主张所用的来源，附一条可复核样例，再记录待测指标。预计收益标为情景估算，实测改进只写已采样的条件。
 
-参考[同一案例的三种写法](../examples/project-value-example.md#三种呈现方式)。简历的具体写法可配合[简历 Skill](../skills/resume-writer/SKILL.md)。
+参考[同一案例的三种写法](../examples/project-value-example.md#三种呈现方式)。简历的具体写法可配合[简历 Skill](../skills/resume-writer/SKILL.zh-CN.md)。
