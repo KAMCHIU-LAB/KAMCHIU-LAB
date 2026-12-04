@@ -8,6 +8,8 @@
 
 香港科技大学 · 电子工程硕士 ｜ 中山大学 · 电子信息科学与技术学士
 
+**项目直达**　[TrajectoryLab 广告出价研究](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [Obsidian AI 工作流](https://github.com/KAMCHIU-LAB/obsidian-ai-workflow) · [股票指数研究](https://github.com/KAMCHIU-LAB/equity-index-research) · [股票市场监测](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/README_zh.md)
+
 ## 代表研究
 
 **[TrajectoryLab](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md)** 研究转化率估计出现偏差、转化反馈延迟时，出价策略如何控制成本。在转化概率高估 50% 的固定对手仿真中，3 个冻结响应模型在 24 个新模拟市场上与冻结反馈基线对照，转化数提高 8.4%，CPA 违约频率下降 24.8 个百分点。[主要结果与适用范围](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-findings.md) · [CPU 回放说明](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md)
@@ -16,11 +18,13 @@
 
 | 方向 | 研究与实践 | 推荐入口 |
 | --- | --- | --- |
-| [出价算法工程](topics/ad-bidding/README.md) | 在可复现的拍卖仿真中研究转化响应估计、延迟反馈和约束出价。 | [实验方案](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-protocol.md) |
-| [一人公司探索](topics/solo-business/README.md) | 搭建可按产品配置的信息工作台，将公开资料整理为项目资料表、机会简报和图文稿。 | [信息产品工作台](topics/solo-business/README.md#信息产品工作台) |
-| [股票投资策略优化](topics/investment/README.md) | 使用同口径的历史数据，复核长期指数配置、因子归因和风险告警。 | [美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/us-market-index-research) |
-| [行业洞察](topics/industry-insights/README.md) | 跟踪广告出价研究与 AI 工程进展，保留原始出处和待验证的问题。 | [AI 工具与模型进展](topics/industry-insights/README.md#ai-工具与模型进展) |
-| [日常工具开发](topics/tools/README.md) | 整理知识管理、开发环境以及可复用的提示词和工作流。 | [工作流与提示词工具箱](toolkit/README.md) |
+| [广告出价算法](topics/ad-bidding/README.md) | 在可复现的拍卖仿真中研究转化响应估计、延迟反馈和约束出价。 | [TrajectoryLab 中文总览](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [广告研究笔记](topics/industry-insights/README.md#广告技术与研究) |
+| [AI 工作流与业务交付](topics/solo-business/README.md) | 将原始材料整理成可核验的交付物。可看公开案例，也可在样例笔记库中试用审阅工具。 | [信息产品工作台案例](topics/solo-business/README.md#信息产品工作台) · [Obsidian 审阅样例](https://github.com/KAMCHIU-LAB/obsidian-ai-workflow) |
+| [投资研究与市场监测](topics/investment/README.md) | 比较股票指数，检验标普风险信号，核对美股、A 股与港股的个股指标。 | [股票指数研究](https://github.com/KAMCHIU-LAB/equity-index-research) · [股票市场监测工具](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/README_zh.md) |
+
+### 工具与阅读
+
+[开发工具](topics/tools/README.md) · [本地模型路由](https://github.com/KAMCHIU-LAB/omx-claude-router) · [行业阅读笔记](topics/industry-insights/README.md)
 
 ## 技术与交流
 

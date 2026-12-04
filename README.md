@@ -8,6 +8,8 @@ Conversion response modeling and bid optimization under budget and cost-per-acqu
 
 Master’s in Electronic Engineering, Hong Kong University of Science and Technology · Bachelor’s in Electronic Information Science and Technology, Sun Yat-sen University
 
+**Projects**　[TrajectoryLab](https://github.com/KAMCHIU-LAB/trajectory-lab) · [Obsidian AI Workflow](https://github.com/KAMCHIU-LAB/obsidian-ai-workflow/blob/main/README.en.md) · [Equity Index Research](https://github.com/KAMCHIU-LAB/equity-index-research/blob/main/README.en.md) · [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor)
+
 ## Featured research
 
 **[TrajectoryLab](https://github.com/KAMCHIU-LAB/trajectory-lab)** studies what happens to bidding decisions when conversion estimates drift or feedback arrives late. In a fixed-opponent simulation with conversion probabilities overestimated by 50%, three frozen response models were evaluated across 24 new markets against a frozen feedback baseline. Conversions rose 8.4% and the frequency of CPA violations fell 24.8 percentage points. [Results and limitations](https://github.com/KAMCHIU-LAB/trajectory-lab#evidence-so-far) · [CPU replay guide](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md)
@@ -18,11 +20,13 @@ Master’s in Electronic Engineering, Hong Kong University of Science and Techno
 
 | Area | Work | Start here |
 | --- | --- | --- |
-| [Ads bidding](topics/ad-bidding/README.en.md) | Response estimation, delayed feedback, and constrained bidding in reproducible auction simulations. | [Experiment design](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-protocol.md) |
-| [Independent products](topics/solo-business/README.en.md) | A configurable research and editorial workspace that turns public sources into project records, opportunity briefs, and articles. | [How the workspace is used](topics/solo-business/README.en.md#research-and-editorial-workspace) |
-| [Investment research](topics/investment/README.en.md) | Long-term index allocation, factor attribution, and market-risk signals tested on comparable historical data. | [U.S. and global equity index research](https://github.com/KAMCHIU-LAB/us-market-index-research) |
-| [Industry research](topics/industry-insights/README.en.md) | Notes on ads research and AI engineering, with original sources and open questions. | [Weekly AI reading queue](topics/industry-insights/README.en.md#weekly-ai-reading-queue) |
-| [Developer tools](topics/tools/README.en.md) | Knowledge management, local development, and reusable prompts and workflows. | [Workflow and prompt library](toolkit/README.en.md) |
+| [Ads bidding](topics/ad-bidding/README.en.md) | Response estimation, delayed feedback and budget or CPA control in reproducible auction simulations. | [TrajectoryLab](https://github.com/KAMCHIU-LAB/trajectory-lab) · [Research notes](topics/industry-insights/README.en.md#ads-technology-and-research) |
+| [AI workflows and delivery](topics/solo-business/README.en.md) | Turn source material into reviewable deliverables. Inspect a published case study or run the note-review workflow on a sample vault. | [Editorial case study](topics/solo-business/README.en.md#research-and-editorial-workspace) · [Obsidian review demo](https://github.com/KAMCHIU-LAB/obsidian-ai-workflow/blob/main/README.en.md) |
+| [Investment research and market monitoring](topics/investment/README.en.md) | Compare equity indexes, examine S&P 500 risk signals, and check individual securities across three markets. | [Equity index research](https://github.com/KAMCHIU-LAB/equity-index-research/blob/main/README.en.md) · [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor) |
+
+### Tools and reading
+
+[Developer tools](topics/tools/README.en.md) · [Local model router](https://github.com/KAMCHIU-LAB/omx-claude-router/blob/main/README.en.md) · [Industry reading notes](topics/industry-insights/README.en.md)
 
 <a id="技术与交流"></a>
 

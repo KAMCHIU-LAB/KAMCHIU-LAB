@@ -1,4 +1,4 @@
-# Independent products
+# AI workflows and delivery
 
 **English** · [简体中文](README.md) · [Profile](../../README.md)
 
@@ -15,6 +15,10 @@ A configurable workspace supports two uses for the same public sources. Research
 | Articles and illustrated drafts | Produce a reviewable article and image cards. Editors can inspect the sources, review comments, and revision history before publication. |
 
 During a trial run, one candidate article stopped at topic selection because the primary data needed to verify a key number was missing. The record retained the open question. For completed work, delivery records distinguish messages received from drafts and image packages awaiting manual publication.
+
+## Try a public workflow
+
+Open the fictional sample vault, review suggestions against the source notes, and approve one of the two proposed items. The CLI writes a follow-up list that links back to the original notes. [Run the Obsidian demo](https://github.com/KAMCHIU-LAB/obsidian-ai-workflow/blob/main/README.en.md)
 
 ## Editorial production and delivery
 
