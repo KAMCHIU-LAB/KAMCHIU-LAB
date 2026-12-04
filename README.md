@@ -12,7 +12,7 @@
 
 | 方向 | 这一块有什么 | 直接入口 |
 | --- | --- | --- |
-| [一人公司探索](topics/solo-business/README.md) | 探索从选题、验证到交付和复盘的个人项目流程。 | [内容制作与验收](toolkit/workflows/editorial-production.md) · [成本收益计算](toolkit/workflows/cost-benefit.md) |
+| [一人公司探索](topics/solo-business/README.md) | 搭建可按产品配置的信息工作台，将同一批公开资料做成项目资料表、机会简报和图文稿。 | [信息产品工作台](topics/solo-business/README.md#信息产品工作台) · [成本收益计算](toolkit/workflows/cost-benefit.md) |
 | [股票投资策略优化](topics/investment/README.md) | 研究长期指数配置、风格因子与风险告警，用同一口径的历史数据复核策略。 | [美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/us-market-index-research) |
 | [出价算法工程](topics/ad-bidding/README.md) | 在可复现的模拟实验中研究转化预估偏差、延迟反馈与预算、CPA 约束。 | [TrajectoryLab 中文总览](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/README.zh-CN.md) · [主要结果](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/bidding-findings.md) · [CPU 复现](https://github.com/KAMCHIU-LAB/trajectory-lab/blob/main/docs/reproduce.md) |
 | [行业洞察](topics/industry-insights/README.md) | 跟踪广告出价研究、AI 编程工具与模型进展，保留原始出处和证据边界。 | [研究简报](topics/industry-insights/README.md#广告技术与研究) · [每周阅读队列](topics/industry-insights/README.md#ai-工具与模型进展) |
