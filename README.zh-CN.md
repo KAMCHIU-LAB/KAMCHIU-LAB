@@ -26,6 +26,21 @@
 
 [开发工具](topics/tools/README.md) · [本地模型路由](https://github.com/KAMCHIU-LAB/omx-claude-router) · [行业阅读笔记](topics/industry-insights/README.md)
 
+## 主页架构
+
+```mermaid
+flowchart LR
+    Visitor["GitHub 访问者"] --> Profile["中文或英文主页"]
+    Profile --> Topics["主题导览与公开案例"]
+    Profile --> Repos["代表性公开项目"]
+    Topics --> Repos
+    Topics --> Toolkit["工作流工具箱"]
+    Repos --> Evidence["项目方法、复现步骤与结果"]
+    Toolkit --> Example["已填写样例与复用模板"]
+```
+
+GitHub 渲染中英文 Markdown 主页，通过相对链接进入对应语言的主题导览与工具箱。各公开项目独立维护依赖、运行命令和产物。主页依赖 GitHub 的 Markdown 渲染，工具箱采用可公开的资料与虚构样例。[主题导览](topics/tools/README.md) · [工作流工具箱](toolkit/README.md)
+
 ## 技术与交流
 
 Python · PyTorch · SQL · RTB / oCPX · 约束优化 · 仿真与实验设计

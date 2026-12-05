@@ -28,6 +28,21 @@ Master’s in Electronic Engineering, Hong Kong University of Science and Techno
 
 [Developer tools](topics/tools/README.en.md) · [Local model router](https://github.com/KAMCHIU-LAB/omx-claude-router/blob/main/README.en.md) · [Industry reading notes](topics/industry-insights/README.en.md)
 
+## Profile architecture
+
+```mermaid
+flowchart LR
+    Visitor["GitHub visitor"] --> Profile["English or Chinese profile"]
+    Profile --> Topics["Topic guides and public case studies"]
+    Profile --> Repos["Featured public repositories"]
+    Topics --> Repos
+    Topics --> Toolkit["Workflow toolkit"]
+    Repos --> Evidence["Project methods, reproduction steps and results"]
+    Toolkit --> Example["Filled example and reusable template"]
+```
+
+GitHub renders the two Markdown profile pages. Their relative links lead to the bilingual topic guides and toolkit. Each linked public repository owns its dependencies, run commands, and artifacts. The profile only needs GitHub Markdown to render, and the toolkit uses public sources and fictional examples. [Topic guide](topics/tools/README.en.md) · [Workflow toolkit](toolkit/README.en.md)
+
 <a id="技术与交流"></a>
 
 ## Technical background and contact
